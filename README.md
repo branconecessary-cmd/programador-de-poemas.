@@ -41,3 +41,37 @@ O criador atua como o **primeiro experimento social** da própria metodologia: a
 <div align="center">
   <sub>Desenvolvido sob o codinome artístico <b>A Invasão do Poeta</b> | Projeto de Tecnologia Social e P&D</sub>
 </div>
+
+# Programador de Poemas
+
+**A poesia é a tecnologia da alma.**
+
+Protocolo de governança para IA generativa criado por Patrick Branco Campos, assinado A Invasão do Poeta. Não é um gerador de poemas: é um harness por fora do modelo que trava o automatismo da IA e preserva a voz, a autoria e a visceralidade de quem escreve.
+
+> Não estou tentando fazer a inteligência artificial pensar por mim. Estou construindo mecanismos para impedir que ela pense no meu lugar.
+
+## Como funciona
+
+1. **Dado bruto intocado** — o autor entrega o texto ditado ou escrito, preservado com hash.
+2. **Transcrição fiel** — sem tirar vírgula, sem alisar.
+3. **Proposta separada** — ortografia e semântica leve, sem apagar licença poética, analogia, sentimento ou ritmo.
+4. **Sugestão opcional** — só se o autor quiser, sempre separada do bruto.
+5. **Aprovação do autor** — nada avança sem o autor aprovar, recusar ou ajustar.
+6. **Crivo de similaridade** — aviso, nunca garantia, antes da entrega.
+7. **Entrega registrada** — obra guardada, não publicada automaticamente.
+
+A máquina assessora. O autor decide.
+
+## Estado atual — dezembro de 2026
+
+- Fluxo completo funcionando em ambiente real: autores, cofres, obras e registros em banco D1, backend serverless na Cloudflare e modelo de IA chamado só no backend, com chave fora da tela.
+- Prompt Mestre de cada autor fica no cofre, montado internamente a cada chamada. O cliente nunca vê o Prompt Mestre.
+- Acessibilidade como fundamento: pensado para TDAH, dislexia, autismo e outras dificuldades de expressão. O pensamento corre mais rápido que o teclado; o protocolo nasce do ditado do dado bruto.
+- Metodologia de interação humano-IA: metacognição, antiautomatismo, engenharia de prompts, gestão de contexto e governança intelectual.
+
+## Autor
+
+Patrick Branco Campos — O Analista de Sistemas Poeta. Gestão da Tecnologia da Informação e Analista de Sistemas pelo Senac, certificações OpenAI e AWS, mais de 10 anos em suporte técnico avançado, infraestrutura, cloud e IA generativa.
+
+Todos os direitos reservados.
+
